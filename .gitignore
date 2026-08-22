@@ -1,0 +1,13 @@
+# Arquivos locais do sistema operacional
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+# Configurações locais e segredos eventuais
+.env
+.env.*
+!.env.example
+
+# Saídas de ferramentas locais
+coverage/
+dist/

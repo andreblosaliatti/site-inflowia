@@ -1,8 +1,8 @@
 # FSD — Site Institucional e Comercial da InFlowIA
 
-**Versão:** 1.1  
-**Data:** 19/08/2026  
-**Status:** Validado e pronto para codificação  
+**Versão:** 1.2  
+**Data:** 21/08/2026  
+**Status:** Validado para codificação; publicação condicionada aos insumos finais  
 **Produto:** Site institucional e comercial da InFlowIA  
 **Arquitetura:** site multipágina estático em HTML5, CSS3 e JavaScript Vanilla  
 **Hospedagem:** GitHub Pages  
@@ -34,6 +34,16 @@ O FSD define:
 - procedimento de publicação.
 
 O FSD não cria funcionalidades de negócio além das já aprovadas.
+
+## 1.1 Documentos visuais e precedência
+
+A referência visual oficial está consolidada em `docs/DESIGN.md`, extraída do protótipo aprovado `docs/inflowia-design-system-premium.html`.
+
+Em caso de divergência, prevalecem, nesta ordem:
+
+1. este FSD para escopo, comportamento, regras de negócio, conteúdo obrigatório e restrições técnicas;
+2. `docs/DESIGN.md` para decisões visuais;
+3. o protótipo HTML como referência de aparência e composição, sem reaproveitamento obrigatório de seu código.
 
 ---
 
@@ -308,6 +318,8 @@ A implementação deve evitar dependência de rotas geradas por JavaScript.
 Em produção com domínio próprio, os links internos e assets podem utilizar caminhos absolutos a partir da raiz (`/assets/...`, `/cases/...`).
 
 Antes da ativação do domínio próprio, a validação principal deve ocorrer por servidor local apontando para a raiz do repositório, evitando que diferenças de subdiretório do endereço temporário do GitHub Pages sejam confundidas com erro de produção.
+
+O lançamento público ocorrerá no domínio oficial `https://www.inflowia.com.br`. A URL temporária de projeto do GitHub Pages não é ambiente oficial de homologação e não deve orientar a política final de caminhos.
 
 ---
 
@@ -1229,7 +1241,7 @@ Referências comerciais internas atuais:
 - gestão recorrente: R$ 750/mês;
 - implantação: R$ 1.500–1.800.
 
-Esses valores só devem aparecer publicamente quando aprovados no conteúdo final. A página deve funcionar integralmente sem exibir preço.
+Na P0, esses valores são exclusivamente internos e não devem aparecer publicamente. A página deve funcionar integralmente sem exibir preço. Qualquer publicação futura exige nova aprovação editorial explícita.
 
 ## 13.7 Case prioritário
 
@@ -1289,7 +1301,7 @@ Mensagem-base:
 
 Resumo da solução e exemplos comerciais/operacionais.
 
-Se a rota `/automacoes/` ainda não estiver publicada, CTA deve levar à própria seção ou contato, não a uma URL inexistente.
+A rota `/automacoes/` é obrigatória na P0. O CTA desta seção deve apontar para `/automacoes/`.
 
 ## 14.6 Sistemas Sob Medida
 
@@ -1451,7 +1463,7 @@ O formulário geral da V1 permanece curto. A qualificação detalhada multi-step
 
 Formspree será o backend externo da V1.
 
-O endpoint será configurado antes da publicação.
+A conta e o endpoint ainda precisam ser criados e configurados antes da publicação. O desenvolvimento pode usar o placeholder abaixo, sem simular envio bem-sucedido em produção.
 
 Placeholder técnico:
 
@@ -1579,8 +1591,8 @@ Não implementar na V1 P0 sem nova validação.
 
 ```js
 export const CONTACT = {
-  whatsappNumber: "[WHATSAPP_E164]",
-  email: "[EMAIL_COMERCIAL]"
+  whatsappNumber: "5551999429127",
+  email: "[EMAIL_COMERCIAL_PENDENTE]"
 };
 ```
 
@@ -2256,10 +2268,10 @@ Os textos abaixo são defaults de implementação e podem ser refinados editoria
 Formato:
 
 ```text
-https://[DOMINIO_OFICIAL]/rota/
+https://www.inflowia.com.br/rota/
 ```
 
-O domínio oficial deve ser substituído antes do lançamento.
+O host canônico oficial é `www.inflowia.com.br`.
 
 ## 28.4 Open Graph
 
@@ -2270,7 +2282,7 @@ Metadados mínimos:
 <meta property="og:title" content="...">
 <meta property="og:description" content="...">
 <meta property="og:url" content="...">
-<meta property="og:image" content="https://[DOMINIO]/assets/images/og/...">
+<meta property="og:image" content="https://www.inflowia.com.br/assets/images/og/...">
 ```
 
 Cases podem usar imagem específica.
@@ -2330,7 +2342,7 @@ Exemplo estrutural:
 ```text
 User-agent: *
 Allow: /
-Sitemap: https://[DOMINIO_OFICIAL]/sitemap.xml
+Sitemap: https://www.inflowia.com.br/sitemap.xml
 ```
 
 `robots.txt` não é mecanismo de segurança.
@@ -2395,6 +2407,18 @@ Imagem principal que impacta LCP não deve receber lazy loading.
 - mockups desktop/mobile;
 - ícones premium;
 - OG principal e OG das páginas prioritárias.
+
+## 29.5 Fontes disponíveis e placeholders
+
+Logos PNG aprovados já disponíveis:
+
+- `assets/logo/logo-solo.png`;
+- `assets/logo/logo-vertical.png`;
+- `assets/logo/loro-horizontal.png`.
+
+O nome `loro-horizontal.png` aparenta conter erro de digitação e poderá ser padronizado durante a futura construção, com atualização de todas as referências.
+
+Enquanto foto, screenshots, mockups e imagens OG oficiais não estiverem disponíveis, placeholders podem ser usados somente no desenvolvimento e na revisão de layout. Devem estar claramente identificados, não podem simular cliente, pessoa, depoimento ou resultado real e não podem permanecer na publicação final.
 
 ---
 
@@ -2571,13 +2595,13 @@ Responsável por dados públicos mutáveis de interface:
 
 ```js
 export const CONTACT = {
-  whatsappNumber: "[WHATSAPP_E164]",
-  email: "[EMAIL_COMERCIAL]"
+  whatsappNumber: "5551999429127",
+  email: "[EMAIL_COMERCIAL_PENDENTE]"
 };
 
 export const SOCIAL = {
-  instagram: "[URL_OU_NULL]",
-  linkedin: "[URL_OU_NULL]"
+  instagram: "https://www.instagram.com/inflowia/",
+  linkedin: null
 };
 ```
 
@@ -2740,6 +2764,12 @@ Se o número de páginas crescer a ponto de isso se tornar fonte frequente de er
 
 Devem parecer visualização conceitual, não captura de resultado de cliente.
 
+## 38.4 Redação e aprovação editorial
+
+A futura implementação pode redigir a copy final das páginas e respostas de FAQ a partir das mensagens, regras e limites deste FSD. Todo texto deverá passar por revisão editorial antes da publicação.
+
+Não inventar promessa, especialização, preço, métrica, depoimento, autorização ou cláusula jurídica. Conteúdo provisório e placeholders não podem permanecer na versão publicada.
+
 ---
 
 # 39. Conteúdo comercial e preço
@@ -2751,17 +2781,18 @@ Pode aparecer:
 - Site Essencial — a partir de R$ 990;
 - Site Empresarial — a partir de R$ 1.500.
 
-## 39.2 Condicional/editorial
+## 39.2 Condicional/editorial para páginas P1
 
-Pode aparecer se aprovado no conteúdo final:
+Pode aparecer em páginas P1 somente após nova aprovação editorial explícita:
 
 - Landing Page Essencial — R$ 600–700;
 - Landing Page de Conversão — R$ 900–1.200;
-- implantação de Captação Digital — R$ 1.500–1.800;
-- gestão de tráfego/captação — referência atual de R$ 750/mês.
+- gestão de tráfego — referência atual de R$ 750/mês.
 
-## 39.3 Não apresentar como preço fixo público
+## 39.3 Não apresentar como preço público na P0
 
+- implantação de Captação Digital — referência interna de R$ 1.500–1.800;
+- gestão de tráfego/captação — referência interna de R$ 750/mês;
 - sistemas sob medida;
 - automações complexas;
 - diagnóstico técnico;
@@ -2774,18 +2805,23 @@ Faixas são referências atuais e não devem virar promessa rígida de escopo.
 
 ---
 
-# 40. Metadados de configuração pendentes
+# 40. Metadados de configuração
 
-Antes de produção, preencher:
+## 40.1 Definidos
 
 ```text
-[DOMINIO_OFICIAL]
-[WHATSAPP_E164]
-[EMAIL_COMERCIAL]
+DOMINIO_OFICIAL=https://www.inflowia.com.br
+WHATSAPP_E164=5551999429127
+INSTAGRAM_URL=https://www.instagram.com/inflowia/
+```
+
+## 40.2 Pendentes antes da produção
+
+```text
+[EMAIL_COMERCIAL_PENDENTE]
 [FORMSPREE_ENDPOINT]
 [GTM_CONTAINER_ID]
 [GA4_CONFIGURACAO]
-[INSTAGRAM_URL_OU_NULL]
 [LINKEDIN_URL_OU_NULL]
 [SITE_PESSOAL_URL]
 ```
@@ -2831,14 +2867,14 @@ Gerar a partir do símbolo isolado da InFlowIA.
 
 Arquivo P0.
 
-Antes do domínio final, o conteúdo deve ser revisado para não apontar sitemap para host incorreto.
+O sitemap deve apontar para o domínio oficial definido.
 
 Produção:
 
 ```text
 User-agent: *
 Allow: /
-Sitemap: https://[DOMINIO_OFICIAL]/sitemap.xml
+Sitemap: https://www.inflowia.com.br/sitemap.xml
 ```
 
 ---
