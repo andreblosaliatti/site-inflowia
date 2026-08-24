@@ -1,5 +1,12 @@
 # Registro de erros e soluções
 
+## 23/08/2026 - Título escuro invisível na seção clara de projetos
+
+- Sintoma: o H2 “Tecnologia que já saiu do papel” ocupava espaço, mas permanecia branco sobre a superfície clara.
+- Causa: o heading global definia cor própria e não herdava a cor aplicada apenas ao container da seção.
+- Solução aplicada: definir explicitamente `color: var(--ink)` também no H2 dentro de `.projects` e revalidar no navegador.
+- Como evitar no futuro: ao alternar superfícies escuras e claras, testar o componente completo e seus filhos com cores explícitas, não apenas a cor herdada do container.
+
 Use este arquivo para registrar erros relevantes, causa, solução efetiva e prevenção. Não registrar segredos, credenciais, payloads de formulário ou dados pessoais.
 
 ## <data> - <título curto do erro>
@@ -50,3 +57,10 @@ Use este arquivo para registrar erros relevantes, causa, solução efetiva e pre
 - Causa: combinação de `font-size` global com máximo de 5,75 rem, largura de 12 caracteres, espaçamento amplo entre colunas e padding vertical orientado apenas pela largura da viewport.
 - Solução aplicada: definir escala específica menor para o H1 do hero, ampliar sua largura útil, compactar gaps e padding, equilibrar a proporção das colunas e criar uma media query por altura para desktops com até 44 rem.
 - Como evitar no futuro: validar heroes também por altura de viewport, especialmente em notebooks e capturas panorâmicas, não apenas por largura.
+
+## 23/08/2026 - Screenshots distorcidos por proporções forçadas
+
+- Sintoma: imagens de projetos com dimensões diferentes apareciam esticadas, recortadas ou visualmente comprometidas; a montagem de interfaces no hero também perdeu clareza.
+- Causa: uso de `aspect-ratio`, alturas fixas e `object-fit: cover` em screenshots com proporções distintas.
+- Solução aplicada: restaurar o hero conceitual anterior, remover proporções fixas e excluir as sobreposições criadas por CSS; cada projeto agora exibe um único screenshot principal em fluxo normal.
+- Como evitar no futuro: tratar screenshots como evidência de interface, preservando sua proporção original e validando separadamente imagens desktop, mobile e de página longa.

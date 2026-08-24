@@ -270,3 +270,11 @@ Nenhuma meta numérica é definida sem histórico aprovado.
 - CTAs apontam para destinos funcionais na fase atual;
 - materiais pendentes continuam explicitamente identificados;
 - a implementação preserva stack, acessibilidade e design system.
+
+## 17. Ajuste editorial aprovado — 24/08/2026
+
+- A Home não deve apresentar foto, nome, biografia ou bloco pessoal do fundador.
+- A confiança passa a ser sustentada pelos projetos e por depoimentos reais fornecidos pelo responsável pelo site.
+- A navegação da Home pode omitir “Sobre” enquanto não houver uma página institucional aprovada sem exposição pessoal.
+- O bloco principal de projetos deve equilibrar sistemas, plataforma e desenvolvimento web, incluindo a PrintGráfik entre os projetos prioritários.
+- Foram aprovados para a Home os depoimentos de MedicFlow, PrintGráfik e Sistema de Gestão para Gráfica Digital, conforme redação fornecida em 24/08/2026.

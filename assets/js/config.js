@@ -1,5 +1,6 @@
 export const CONTACT = Object.freeze({
   whatsappNumber: "5551999429127",
+  defaultMessage: "Olá, vim pelo site da InFlowIA e gostaria de entender qual solução faz sentido para minha empresa.",
   email: "[EMAIL_COMERCIAL_PENDENTE]",
 });
 
@@ -12,3 +13,5 @@ export const INTEGRATIONS = Object.freeze({
   formspreeEndpoint: "[FORMSPREE_ENDPOINT]",
   gtmContainerId: "[GTM_CONTAINER_ID]",
 });
+
+export const CONSENT_STORAGE_KEY = "inflowia_consent_v1";

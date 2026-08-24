@@ -1,5 +1,50 @@
 # Status do projeto
 
+## Atualização — 23/08/2026 — Revisão premium e comercial da Home
+
+### Concluído
+
+- Home reorganizada para priorizar evidência visual e projetos reais.
+- Hero conceitual anterior restaurado após revisão visual; screenshots reais permanecem nas seções de projetos.
+- Faixa de prova adicionada com cinco projetos presentes nos assets.
+- Dores simplificadas de cinco para quatro e apresentadas sem excesso de cards.
+- Três cases tecnológicos transformados em seções editoriais com screenshots reais.
+- “Da planilha ao sistema” redesenhado como fluxo visual comparativo.
+- Processo simplificado para Descoberta, Planejamento, Desenvolvimento e Implantação & Evolução.
+- Desenvolvimento Web passou a mostrar o portal Entre um Lugar e Outro e o site PrintGráfik em desktop/mobile.
+- Seção do fundador removida posteriormente por decisão editorial de 24/08/2026.
+- Estrutura de depoimentos preparada para receber conteúdo real e autorizado.
+- Crescimento Digital mantido como capacidade complementar.
+- FAQ, CTA final, tracking progressivo e WhatsApp contextual revisados.
+
+## Atualização — 24/08/2026 — Projetos e prova social
+
+### Concluído
+
+- Seção pessoal do fundador removida da Home por decisão editorial.
+- Links “Sobre” removidos do header e do footer para evitar destino inexistente.
+- PrintGráfik promovida ao bloco principal de projetos, equilibrando sistemas, plataforma e desenvolvimento web.
+- PrintGráfik removida do bloco web inferior para evitar duplicidade.
+- Placeholder de depoimentos substituído pelos três textos reais fornecidos: MedicFlow, PrintGráfik e Sistema de Gestão para Gráfica Digital.
+
+**Situação:** decisão editorial registrada; implementação e validação visual desta revisão concluídas em 24/08/2026.
+
+### Validação
+
+- HTML: um H1, 40 IDs únicos, 38 links e 33 assets locais válidos.
+- Nenhuma rota interna vazia vinculada.
+- Todos os módulos JavaScript passaram no `node --check`.
+- Servidor local e assets utilizados responderam HTTP 200.
+- Testes visuais concluídos em desktop e 375 px, incluindo menu, submenu, cases e FAQ.
+- Console do navegador sem erros ou avisos.
+- Contraste do título da seção Projetos corrigido após inspeção visual.
+
+### Pendências editoriais
+
+- Autorização final de publicação dos nomes, logos e screenshots.
+- Métricas comprovadas, caso sejam publicadas futuramente.
+- Favicon e assets Open Graph finais.
+
 ## Atualização — 22/08/2026 — Reposicionamento estratégico V2
 
 ### Concluído
@@ -19,9 +64,9 @@
 - Cases seguem genéricos até autorização.
 - QA visual manual e implementação das páginas internas permanecem para as próximas etapas.
 
-**Última atualização:** 22/08/2026 — reposicionamento estratégico e Home V2  
-**Fase atual:** V2.1 — Estratégia e Home tecnológica  
-**Próximo passo recomendado:** homologar visualmente a Home e então implementar as páginas de soluções técnicas.
+**Última atualização:** 23/08/2026 — revisão premium e comercial da Home
+**Fase atual:** V2.1 — Home tecnológica com evidência real
+**Próximo passo recomendado:** aprovar editorialmente os projetos e fornecer foto/depoimentos antes da publicação.
 
 ## Estado atual
 
@@ -31,7 +76,7 @@ Header, Footer, botões, badges, cards, ícones SVG, menu mobile, FAQ e animaç�
 
 A primeira dobra foi reequilibrada após revisão visual do usuário: o H1 recebeu escala e largura mais adequadas, as colunas foram aproximadas, os espaçamentos foram reduzidos e o painel ganhou uma variante compacta para desktops com pouca altura.
 
-Cases e foto do fundador permanecem como placeholders de desenvolvimento explicitamente identificados. A página continua com `noindex, nofollow` e não está pronta para publicação.
+Os projetos permanecem sujeitos à autorização editorial final. A página continua com `noindex, nofollow` e não está pronta para publicação.
 
 Não foram implementados formulário, Formspree, WhatsApp contextual dinâmico, tracking, UTMs, consentimento ou páginas de serviço. O CTA final usa o número público já aprovado na configuração.
 
@@ -130,11 +175,28 @@ Não foram implementados formulário, Formspree, WhatsApp contextual dinâmico, 
 - `git diff --check`: interrompido apenas pelos espaços finais já existentes no cabeçalho Markdown do FSD; nenhuma correção aplicada ao documento-fonte.
 - Navegador interno: indisponível por falha de inicialização dos arquivos temporários do controlador no workspace UNC.
 
+## Revisão visual da Home — 23/08/2026
+
+- [x] Hero conceitual anterior restaurado, sem montagem de screenshots na primeira dobra.
+- [x] Screenshots de sistemas e sites ajustados para preservar a proporção original.
+- [x] Telas verticais configuradas com encaixe integral, sem corte forçado.
+- [x] Primeira dobra validada no navegador em 1440 × 900 px e 375 × 812 px.
+- [x] Hero anterior confirmado no DOM e composição responsiva aprovada visualmente.
+
+**Situação:** revisão concluída; imagens reais permanecem nas seções de projetos, com proporções preservadas.
+
+### Simplificação das imagens de projetos
+
+- [x] Sobreposições removidas dos três projetos de sistemas e dos dois projetos web.
+- [x] Cada projeto passou a exibir somente um screenshot principal em fluxo normal.
+- [x] Altura e largura artificiais removidas dos contêineres de mídia.
+- [x] Estrutura preparada para receber uma montagem única e pronta por projeto.
+
 ## Pendências externas para publicação
 
 - E-mail comercial, endpoint Formspree, GTM e GA4.
 - LinkedIn e site pessoal, se oficiais.
-- Foto do fundador, materiais e autorizações de cases.
+- Materiais e autorizações de cases.
 - Mockups, favicons e imagens Open Graph.
 - Política de Privacidade e textos finais de consentimento.
 - Estratégia que impeça exposição acidental de `docs/` pelo GitHub Pages.

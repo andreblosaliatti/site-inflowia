@@ -1,5 +1,23 @@
 # Inventário de insumos do projeto
 
+## Assets adicionados e utilizados — 23/08/2026
+
+- Impress: dashboard, orçamento, login e logo.
+- MedicFlow: dashboard, agenda, lista, login, landing page e logo.
+- Leidy Cleaner: Home, áreas de cliente/profissional, telas mobile e logos.
+- Entre um Lugar e Outro: Home, roteiros, conteúdo e logo.
+- PrintGráfik: Home, empresa, produtos, mobile, fachada e logo.
+- Avant: telas mobile e marca disponíveis para uso futuro.
+
+Os materiais foram integrados à Home em ambiente não indexável. A autorização editorial final de nomes, logos e screenshots continua obrigatória antes da publicação.
+
+## Insumos editoriais aprovados — 24/08/2026
+
+- Depoimento da MedicFlow fornecido para publicação na Home.
+- Depoimento da PrintGráfik fornecido para publicação na Home.
+- Depoimento do Sistema de Gestão para Gráfica Digital fornecido para publicação na Home.
+- Decisão de não exibir o fundador ou informações pessoais na Home.
+
 ## Revisão estratégica V2 — 22/08/2026
 
 - Disponíveis: `PRD_InFlowIA_Site_v2.md`, `FSD_v2.md` e Home tecnológica V2.
@@ -27,7 +45,6 @@
 O FSD exige ou prevê os itens abaixo, mas eles não estão presentes em `docs/` como arquivos próprios:
 
 - favicon;
-- foto final do fundador;
 - screenshots e logos autorizados dos cases;
 - mockups desktop e mobile;
 - ícones premium;
@@ -47,7 +64,7 @@ O PNG embutido no protótipo HTML permanece apenas como referência. A implement
 
 ## Pendências de identificação e uso
 
-1. Fornecer foto oficial do fundador, screenshots, logos e autorizações dos cases, mockups e imagens OG.
+1. Fornecer screenshots, logos e autorizações dos cases, mockups e imagens OG.
 2. Definir e criar o e-mail comercial.
 3. Criar a conta e o endpoint do Formspree.
 4. Fornecer Política de Privacidade e textos finais de consentimento antes da publicação.

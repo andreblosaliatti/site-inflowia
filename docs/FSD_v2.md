@@ -402,3 +402,12 @@ Como GitHub Pages não oferece redirecionamento HTTP nativo, a solução poderá
 - compatibilidade das URLs antigas resolvida;
 - testes de teclado, responsividade, navegadores e desempenho concluídos;
 - nenhum placeholder ou nota de desenvolvimento publicado.
+
+## 21. Ajuste editorial aprovado — 24/08/2026
+
+1. Remover da Home a seção do fundador e qualquer foto, nome ou descrição pessoal associada.
+2. Remover da navegação da Home links “Sobre” sem destino funcional.
+3. Exibir a PrintGráfik no bloco principal de projetos, junto aos projetos de sistemas e plataformas.
+4. Evitar duplicar a PrintGráfik na seção posterior de Desenvolvimento Web.
+5. Substituir o placeholder de prova humana por três depoimentos reais: MedicFlow, PrintGráfik e Sistema de Gestão para Gráfica Digital.
+6. Manter os depoimentos exatamente com a redação fornecida e sem acrescentar cargos, nomes de pessoas, métricas ou resultados não informados.
