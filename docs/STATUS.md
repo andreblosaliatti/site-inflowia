@@ -200,3 +200,33 @@ Não foram implementados formulário, Formspree, WhatsApp contextual dinâmico, 
 - Mockups, favicons e imagens Open Graph.
 - Política de Privacidade e textos finais de consentimento.
 - Estratégia que impeça exposição acidental de `docs/` pelo GitHub Pages.
+
+## Atualização — 24/08/2026 — Correção visual do formulário da Fase 3
+
+### Concluído
+
+- Formulário reorganizado em card responsivo: uma coluna no mobile e duas no desktop.
+- Labels posicionadas acima dos controles e textarea em largura total.
+- Campo obrigatório “Ramo da empresa” adicionado com validação de 2 a 100 caracteres.
+- Estrutura HTML corrigida para separar formulário e CTA final.
+- Controles de consentimento movidos para dentro do `body` e painel oculto corrigido.
+
+### Validação
+
+- JavaScript validado com `node --check`.
+- HTML analisado pelo parser do Python e `git diff --check` aprovado.
+- Navegador: grid desktop validado em duas colunas; mobile validado em uma coluna com 286 px úteis a 375 px.
+- Envio real continua dependente do endpoint público do Formspree.
+
+## Atualização — 24/08/2026 — Soluções técnicas V2
+
+### Concluído
+
+- Criadas as rotas `/sistemas-sob-medida/`, `/aplicativos-plataformas/` e `/automacoes-integracoes/`.
+- Implementadas seções de hero, problema, entregáveis autorizados, processo, prova em validação e CTA.
+- Criado o estilo responsivo compartilhado em `assets/css/pages/services.css`.
+
+### Validação
+
+- Estrutura HTML das três rotas analisada pelo parser do Python.
+- `git diff --check` aprovado.
