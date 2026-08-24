@@ -230,3 +230,33 @@ Não foram implementados formulário, Formspree, WhatsApp contextual dinâmico, 
 
 - Estrutura HTML das três rotas analisada pelo parser do Python.
 - `git diff --check` aprovado.
+
+## Atualização — 24/08/2026 — Menu global padronizado
+
+- O header da Home foi reutilizado nas três páginas técnicas.
+- Estrutura, submenu, CTA e controle mobile agora são idênticos; apenas a indicação da rota ativa varia.
+- Removida a variante temporária de menu estático da página de Aplicativos.
+- Validação: controles `data-menu-toggle` e `data-navigation` presentes nas três rotas; `git diff --check` aprovado.
+
+## Atualização — 24/08/2026 — Rota própria de Desenvolvimento Web
+
+- Criada a rota `/desenvolvimento-web/` com hero, problemas, entregáveis, processo, projetos, FAQ e CTA.
+- Adicionados os exemplos web PrintGráfik e Entre um Lugar e Outro com assets existentes.
+- Menus, card da Home e links relacionados agora apontam para a rota própria.
+- Validação: rota, assets, menu mobile e links verificados; `git diff --check` aprovado.
+## Atualização — 24/08/2026 — Contato flutuante e redes sociais
+
+- Adicionado botão circular de WhatsApp no canto inferior direito, usando ícone SVG colorido.
+- Redes sociais foram movidas para o rodapé com ícones SVG coloridos e alinhamento ao container.
+- Botão refinado com borda branca reforçada, foco visível e animação leve de elevação, escala e rotação no hover.
+- WhatsApp usa o número e a mensagem pública de `assets/js/config.js`.
+- Instagram oficial foi habilitado; Facebook permanece condicionado à URL oficial.
+- Validação visual realizada em servidor HTTP local, com posição fixa aprovada em desktop.
+- `node --check assets/js/main.js` e `git diff --check` aprovados.
+
+## Atualização — 24/08/2026 — Rodapé global padronizado
+
+- O mesmo rodapé completo da Home foi aplicado às cinco páginas implementadas.
+- Os links internos do rodapé agora usam destinos absolutos e funcionam a partir de qualquer rota.
+- Os fechamentos HTML das páginas de Sistemas, Aplicativos e Automações foram reparados.
+- Validação: cinco rodapés idênticos, um `footer` por página, documentos HTML fechados corretamente e `git diff --check` aprovado.

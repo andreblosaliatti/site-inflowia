@@ -6,6 +6,7 @@ export const CONTACT = Object.freeze({
 
 export const SOCIAL = Object.freeze({
   instagram: "https://www.instagram.com/inflowia/",
+  facebook: null,
   linkedin: null,
 });
 

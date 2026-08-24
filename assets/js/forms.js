@@ -4,6 +4,7 @@ import { buildWhatsAppUrl } from "./whatsapp.js";
 
 const constraints = {
   name: [2, 80, "Informe seu nome entre 2 e 80 caracteres."],
+  industry: [2, 100, "Informe o ramo da empresa entre 2 e 100 caracteres."],
   company: [2, 120, "Informe a empresa entre 2 e 120 caracteres."],
   whatsapp: [8, 20, "Informe um WhatsApp válido."],
   interest: [1, 80, "Selecione um interesse."],

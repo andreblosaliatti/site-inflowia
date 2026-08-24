@@ -64,3 +64,20 @@ Use este arquivo para registrar erros relevantes, causa, solução efetiva e pre
 - Causa: uso de `aspect-ratio`, alturas fixas e `object-fit: cover` em screenshots com proporções distintas.
 - Solução aplicada: restaurar o hero conceitual anterior, remover proporções fixas e excluir as sobreposições criadas por CSS; cada projeto agora exibe um único screenshot principal em fluxo normal.
 - Como evitar no futuro: tratar screenshots como evidência de interface, preservando sua proporção original e validando separadamente imagens desktop, mobile e de página longa.
+
+## 24/08/2026 - Formulário sem layout e HTML aninhado incorretamente
+
+- Sintoma: labels e campos apareciam comprimidos em uma única linha, o CTA envolvia o formulário e o painel de privacidade podia cobrir a página.
+- Causa: a folha de estilos do formulário não estava vinculada, as seções foram inseridas com fechamento incorreto e o CSS do painel sobrescrevia o atributo `hidden`.
+- Solução aplicada: criar e vincular `assets/css/pages/form.css`, reorganizar as seções no HTML, adicionar regra explícita para elementos de consentimento ocultos e validar em desktop/mobile.
+- Como evitar no futuro: validar visualmente cada componente novo em servidor HTTP e conferir a hierarquia final do DOM antes de encerrar a fase.
+
+---
+## 24/08/2026 - Porta do servidor local já estava em uso
+
+- Sintoma: uma nova tentativa de iniciar o servidor na porta 8765 retornou `Address already in use`.
+- Causa: já havia um servidor local ativo nessa porta.
+- Solução aplicada: reutilizar o servidor existente para a validação no navegador.
+- Como evitar no futuro: verificar a porta antes de iniciar outra instância e reutilizar o servidor ativo quando adequado.
+
+---

@@ -1,0 +1,14 @@
+.contact-form-section { background: #0a1928; }
+.contact-form-section__grid { display: grid; gap: var(--space-7); }
+.lead-form { display: grid; gap: var(--space-5); padding: clamp(1.25rem, 3vw, 2rem); border: 1px solid var(--border); border-radius: var(--radius-md); background: rgba(17, 43, 66, .62); }
+.lead-form__fields { display: grid; gap: 1rem; }
+.lead-form label { display: grid; gap: .45rem; color: var(--text); font-size: .85rem; font-weight: 750; }
+.lead-form input, .lead-form select, .lead-form textarea { width: 100%; padding: .78rem .85rem; color: var(--text); border: 1px solid var(--border); border-radius: var(--radius-sm); background: rgba(7, 19, 31, .7); font: inherit; }
+.lead-form input:focus, .lead-form select:focus, .lead-form textarea:focus { border-color: var(--cyan); outline: 3px solid rgba(22,216,232,.18); outline-offset: 1px; }
+.field-error { min-height: 1.1em; color: #fca5a5; font-size: .75rem; font-weight: 600; }
+.lead-form__notice, .form-status { margin: 0; color: var(--muted); font-size: .82rem; }.form-status--error { color: #fca5a5; }.form-status--success { color: #86efac; }
+.lead-form__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
+.consent-banner { position: fixed; z-index: 200; right: 1rem; bottom: 1rem; left: 1rem; display: grid; gap: 1rem; max-width: 52rem; margin-inline: auto; padding: 1rem; border: 1px solid var(--border); border-radius: var(--radius-md); background: #0e2234; box-shadow: var(--shadow-md); }.consent-banner p { margin: 0; font-size: .84rem; }.consent-banner div { display: flex; flex-wrap: wrap; gap: .65rem; }
+.consent-banner[hidden], .consent-panel[hidden] { display: none; }
+.consent-panel { position: fixed; z-index: 210; inset: 0; display: grid; padding: 1rem; background: rgba(0,0,0,.65); place-items: center; }.consent-panel > div { width: min(100%, 30rem); padding: 1.5rem; border-radius: var(--radius-md); background: var(--surface); }.consent-panel form { display: grid; gap: 1rem; }.consent-panel label { display: block; }
+@media (min-width: 52rem) { .contact-form-section__grid { grid-template-columns: .8fr 1.2fr; align-items: start; }.lead-form__fields { grid-template-columns: repeat(2, minmax(0,1fr)); }.lead-form__full { grid-column: 1 / -1; } }
