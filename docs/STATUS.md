@@ -78,7 +78,7 @@ A primeira dobra foi reequilibrada após revisão visual do usuário: o H1 receb
 
 Os projetos permanecem sujeitos à autorização editorial final. A página continua com `noindex, nofollow` e não está pronta para publicação.
 
-Não foram implementados formulário, Formspree, WhatsApp contextual dinâmico, tracking, UTMs, consentimento ou páginas de serviço. O CTA final usa o número público já aprovado na configuração.
+Formulário, Formspree, WhatsApp contextual, coleta de UTMs e páginas técnicas estão implementados. GTM, GA4 e os textos finais de privacidade permanecem pendentes.
 
 ## Progresso por fase
 
@@ -194,7 +194,7 @@ Não foram implementados formulário, Formspree, WhatsApp contextual dinâmico, 
 
 ## Pendências externas para publicação
 
-- E-mail comercial, endpoint Formspree, GTM e GA4.
+- E-mail comercial, GTM e GA4.
 - LinkedIn e site pessoal, se oficiais.
 - Materiais e autorizações de cases.
 - Mockups, favicons e imagens Open Graph.
@@ -216,7 +216,7 @@ Não foram implementados formulário, Formspree, WhatsApp contextual dinâmico, 
 - JavaScript validado com `node --check`.
 - HTML analisado pelo parser do Python e `git diff --check` aprovado.
 - Navegador: grid desktop validado em duas colunas; mobile validado em uma coluna com 286 px úteis a 375 px.
-- Envio real continua dependente do endpoint público do Formspree.
+- Endpoint público do Formspree configurado em 25/08/2026.
 
 ## Atualização — 24/08/2026 — Soluções técnicas V2
 
@@ -260,3 +260,10 @@ Não foram implementados formulário, Formspree, WhatsApp contextual dinâmico, 
 - Os links internos do rodapé agora usam destinos absolutos e funcionam a partir de qualquer rota.
 - Os fechamentos HTML das páginas de Sistemas, Aplicativos e Automações foram reparados.
 - Validação: cinco rodapés idênticos, um `footer` por página, documentos HTML fechados corretamente e `git diff --check` aprovado.
+
+## Atualização — 25/08/2026 — Formspree ativado
+
+- Endpoint público `https://formspree.io/f/xwlegkon` configurado em `assets/js/config.js`.
+- O formulário da Home recebeu `action` e `method="post"` para manter o envio básico disponível sem JavaScript.
+- O envio progressivo continua usando `fetch`, com validação e estados seguros de carregamento, sucesso e erro.
+- A documentação de insumos e pendências foi atualizada sem registrar chaves ou credenciais privadas.

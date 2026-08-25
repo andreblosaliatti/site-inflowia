@@ -11,7 +11,7 @@ export const SOCIAL = Object.freeze({
 });
 
 export const INTEGRATIONS = Object.freeze({
-  formspreeEndpoint: "[FORMSPREE_ENDPOINT]",
+  formspreeEndpoint: "https://formspree.io/f/xwlegkon",
   gtmContainerId: "[GTM_CONTAINER_ID]",
 });
 

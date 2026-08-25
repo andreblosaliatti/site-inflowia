@@ -66,6 +66,6 @@ O PNG embutido no protótipo HTML permanece apenas como referência. A implement
 
 1. Fornecer screenshots, logos e autorizações dos cases, mockups e imagens OG.
 2. Definir e criar o e-mail comercial.
-3. Criar a conta e o endpoint do Formspree.
+3. Endpoint público do Formspree recebido e configurado em 25/08/2026.
 4. Fornecer Política de Privacidade e textos finais de consentimento antes da publicação.
 5. Confirmar GTM, GA4, LinkedIn e site pessoal quando disponíveis.
