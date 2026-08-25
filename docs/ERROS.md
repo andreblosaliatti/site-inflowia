@@ -9,6 +9,13 @@
 
 Use este arquivo para registrar erros relevantes, causa, solução efetiva e prevenção. Não registrar segredos, credenciais, payloads de formulário ou dados pessoais.
 
+## 25/08/2026 - Comando PowerShell de auditoria com pipe vazio
+
+- Sintoma: a primeira execução da validação dos JSON-LD falhou com erro de parser sobre elemento pipe vazio.
+- Causa: a atribuição de resultados do `foreach` foi combinada incorretamente com um pipe na mesma expressão.
+- Solução aplicada: separar a coleta dos resultados da formatação da tabela e executar novamente a mesma checagem.
+- Como evitar no futuro: construir comandos PowerShell em etapas quando houver `foreach`, blocos `try/catch` e pipes na mesma linha.
+
 ## <data> - <título curto do erro>
 
 - Sintoma:

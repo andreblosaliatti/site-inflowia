@@ -1,0 +1,14 @@
+{
+  "name": "InFlowIA",
+  "short_name": "InFlowIA",
+  "icons": [
+    {
+      "src": "/assets/logo/logo-solo.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#07131f",
+  "background_color": "#07131f",
+  "display": "browser"
+}

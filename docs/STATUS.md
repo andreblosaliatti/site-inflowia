@@ -1,5 +1,22 @@
 # Status do projeto
 
+## Atualização — 25/08/2026 — Auditoria técnica de SEO
+
+### Concluído
+
+- Auditoria dos cinco HTML executáveis realizada.
+- Home e quatro páginas de solução liberadas para indexação, com titles, descriptions, canonicals, Open Graph e Twitter Cards próprios.
+- Implementados `Organization`, `WebSite`, `FAQPage` e `Service` com dados reais do site.
+- Criados `robots.txt`, `sitemap.xml`, `site.webmanifest`, `404.html` e `SEO_AUDIT.md`.
+- Sitemap limitado às cinco rotas implementadas, usando URLs absolutas e limpas.
+
+### Pendências
+
+- Imagem Open Graph dedicada em 1200x630 e favicons dedicados.
+- Aprovação editorial final dos cases e configuração do Google Search Console.
+
+**Situação:** SEO técnico da superfície publicada preparado; publicação final continua condicionada aos insumos e à homologação da Fase 7.
+
 ## Atualização — 23/08/2026 — Revisão premium e comercial da Home
 
 ### Concluído
