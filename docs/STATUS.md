@@ -267,3 +267,9 @@ Formulário, Formspree, WhatsApp contextual, coleta de UTMs e páginas técnicas
 - O formulário da Home recebeu `action` e `method="post"` para manter o envio básico disponível sem JavaScript.
 - O envio progressivo continua usando `fetch`, com validação e estados seguros de carregamento, sucesso e erro.
 - A documentação de insumos e pendências foi atualizada sem registrar chaves ou credenciais privadas.
+
+## Atualização — 25/08/2026 — Contatos oficiais atualizados
+
+- WhatsApp global alterado para `+55 51 98101-9127`, incluindo botão flutuante, fallback do formulário e CTAs da Home.
+- Facebook oficial habilitado no rodapé global ao lado do Instagram, com ícone colorido e rótulo acessível.
+- Links externos continuam abrindo em nova aba com `noopener noreferrer`.

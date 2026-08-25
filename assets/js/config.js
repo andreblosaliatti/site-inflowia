@@ -1,12 +1,12 @@
 export const CONTACT = Object.freeze({
-  whatsappNumber: "5551999429127",
+  whatsappNumber: "5551981019127",
   defaultMessage: "Olá, vim pelo site da InFlowIA e gostaria de entender qual solução faz sentido para minha empresa.",
   email: "[EMAIL_COMERCIAL_PENDENTE]",
 });
 
 export const SOCIAL = Object.freeze({
   instagram: "https://www.instagram.com/inflowia/",
-  facebook: null,
+  facebook: "https://web.facebook.com/profile.php?id=61593966112671",
   linkedin: null,
 });
 
