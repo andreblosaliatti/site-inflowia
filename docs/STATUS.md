@@ -1,5 +1,16 @@
 # Status do projeto
 
+## Atualização — 27/08/2026 — Cases de aplicativos na Home
+
+### Concluído
+
+- O segundo projeto da seção “Tecnologia que já saiu do papel” passou a destacar aplicativos para o negócio.
+- Incluídos prints do Leidy Cleaner e do Avant Saúde, com dimensões, carregamento lazy e textos alternativos.
+- Adicionado link direto da Home para `/aplicativos-plataformas/`.
+- Confirmada a seção de cases de aplicativos e plataformas na página específica, com os dois projetos e seus prints.
+
+**Validação:** estrutura, ordem dos projetos, assets referenciados e diagnóstico do editor aprovados.
+
 ## Atualização — 25/08/2026 — Auditoria técnica de SEO
 
 ### Concluído

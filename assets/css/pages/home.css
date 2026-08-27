@@ -94,6 +94,11 @@
 .project-feature__visual--web { background: linear-gradient(145deg,#102337,#1c5273); }
 .project-feature__visual--health { background: linear-gradient(145deg,#0b2632,#12667a); }
 .project-feature__visual--devices { background: linear-gradient(145deg,#072333,#0b6d78); }
+.project-feature__visual--apps { background: linear-gradient(145deg,#092b3b,#0b7d8a); }
+.app-project-screens { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(.7rem,2vw,1.25rem); width: 100%; align-items: start; }
+.app-project-screen { display: grid; gap: .65rem; min-width: 0; }
+.app-project-screen > span { color: var(--cyan-2); font-size: .68rem; font-weight: 850; letter-spacing: .08em; text-align: center; text-transform: uppercase; }
+.app-project-screen > img { display: block; width: 100%; height: auto; border: 1px solid rgba(255,255,255,.2); border-radius: .85rem; box-shadow: 0 1rem 2.5rem rgba(0,0,0,.24); }
 
 .transformation { background: linear-gradient(145deg,#07131f,#0e293d); }
 .transformation__grid { display: grid; gap: clamp(2rem,7vw,5rem); align-items: center; }
